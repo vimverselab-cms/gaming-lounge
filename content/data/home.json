@@ -1,0 +1,411 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Neon Adda",
+  "link2": {
+    "text": "Stations",
+    "href": "/stations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Zones",
+    "href": "/#zones",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Rates",
+    "href": "/#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Tournaments",
+    "href": "/tournaments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Cafe",
+    "href": "/food",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Rules",
+    "href": "/policy#house",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link8": {
+    "text": "Book a station",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "One night.",
+  "text4": "Bring the squad.",
+  "text5": "Fast PCs, big-screen consoles, racing sims and VR above Road 12 in Dhanmondi. Pick a station, choose your hours and pay at the counter.",
+  "text6": "from",
+  "text7": "an hour",
+  "link9": {
+    "text": "Book a station",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "See tournaments",
+    "href": "/tournaments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Station board",
+  "text9": "Free",
+  "text10": "In use",
+  "text11": "Free soon",
+  "text12": "In repair",
+  "text13": "Six rooms, six moods",
+  "text14": "Find your seat",
+  "text15": "Search",
+  "text16": "Platform",
+  "text17": "Any platform",
+  "text18": "Game",
+  "text19": "Any game",
+  "text20": "Sort by",
+  "text21": "Free first",
+  "text22": "Lowest price",
+  "text23": "Highest price",
+  "text24": "Most players",
+  "text25": "Clear filters",
+  "text26": "No station fits",
+  "text27": "Change a filter and try again.",
+  "text28": "Everything you picked is in use. Ask for a place on the waiting list.",
+  "text29": "Clear filters",
+  "link11": {
+    "text": "Join the waiting list",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text30": "Show all stations",
+  "text31": "Stay longer, pay less",
+  "text32": "We apply the best single discount for you. They do not add up.",
+  "text33": "Always included",
+  "text34": "A headset, wiped down before you sit",
+  "text35": "A locker for your bag and helmet",
+  "text36": "Drinking water",
+  "text37": "Someone on the floor who can fix things",
+  "text38": "The Squad Room has one price for all five seats.",
+  "text39": "Friday nights are for brackets",
+  "text40": "Sample events. The lounge confirms dates, places and prizes.",
+  "link12": {
+    "text": "All tournaments",
+    "href": "/tournaments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Food that survives a ranked match",
+  "text42": "Served at your station. We do not deliver outside the lounge.",
+  "link13": {
+    "text": "See the menu",
+    "href": "/food",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text43": "From phone to first match",
+  "text44": "Pick a station",
+  "text45": "Or choose a zone and let us find you a seat.",
+  "text46": "Choose day and hours",
+  "text47": "One to six hours, right up to closing.",
+  "text48": "Confirm on WhatsApp",
+  "text49": "Send the message. We reply and hold the seat.",
+  "text50": "Pay at the counter",
+  "text51": "Cash or mobile banking when you arrive.",
+  "image1": {
+    "src": "https://images.pexels.com/photos/9072394/pexels-photo-9072394.jpeg?auto=compress&cs=tinysrgb&w=900&h=760&fit=crop",
+    "alt": "Row of gaming PCs in blue and red light",
+    "title": null,
+    "width": 900,
+    "height": 760,
+    "loading": "lazy"
+  },
+  "image2": {
+    "src": "https://images.pexels.com/photos/10670819/pexels-photo-10670819.jpeg?auto=compress&cs=tinysrgb&w=520&h=380&fit=crop",
+    "alt": "Gaming headset in violet light",
+    "title": null,
+    "width": 520,
+    "height": 380,
+    "loading": "lazy"
+  },
+  "image3": {
+    "src": "https://images.pexels.com/photos/7862505/pexels-photo-7862505.jpeg?auto=compress&cs=tinysrgb&w=520&h=380&fit=crop",
+    "alt": "Monitors in a neon-lit arena",
+    "title": null,
+    "width": 520,
+    "height": 380,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "https://images.pexels.com/photos/10988017/pexels-photo-10988017.jpeg?auto=compress&cs=tinysrgb&w=520&h=380&fit=crop",
+    "alt": "Woman in a VR headset by a neon arch",
+    "title": null,
+    "width": 520,
+    "height": 380,
+    "loading": "lazy"
+  },
+  "image5": {
+    "src": "https://images.pexels.com/photos/6498955/pexels-photo-6498955.jpeg?auto=compress&cs=tinysrgb&w=520&h=380&fit=crop",
+    "alt": "Hands on a racing wheel",
+    "title": null,
+    "width": 520,
+    "height": 380,
+    "loading": "lazy"
+  },
+  "text52": "Booked the squad room for a birthday. Nobody looked at a phone for four hours.",
+  "text53": "Raiyan, tag \"bhuna\". Squad Room",
+  "text54": "The student rate before four o'clock is the only reason I pass my mornings.",
+  "text55": "Tasnim, tag \"nishi\". PC Rig Zone",
+  "text56": "My father drove the sim for an hour and blamed the pedals. Same as in real life.",
+  "text57": "Adnan, tag \"adn4n\". Racing Sim",
+  "text58": "Good to know",
+  "text59": "Is there an age limit?",
+  "text60": "Players under 13 need an adult with them. Under 18s leave by 21:00 unless a guardian stays.",
+  "text61": "Can I bring my own food?",
+  "text62": "Birthday cake, yes. Other food, no. The cafe is open until 01:00.",
+  "text63": "Can I use my own controller, mouse or keyboard?",
+  "text64": "Yes. Show it at the desk and we plug it in for you.",
+  "text65": "We are a group of ten. What should we book?",
+  "text66": "Take the Squad Room and two consoles, or message us and we will plan it.",
+  "text67": "How do I cancel?",
+  "text68": "Reply to the WhatsApp chat at least two hours before you start. Nothing is charged online.",
+  "text69": "Is the board live?",
+  "text70": "Not on this demo. It is a simulation that shows how the board looks. Message us to be sure.",
+  "image6": {
+    "src": "/assets/img/fallback.svg",
+    "alt": "Photo, large view",
+    "title": null,
+    "width": 1400,
+    "height": 900,
+    "loading": "eager"
+  },
+  "text71": "Is a station free right now?",
+  "link14": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text72": "A gaming lounge above Road 12. Play by the hour, eat at your seat, stay for the final.",
+  "text73": "Play",
+  "link15": {
+    "text": "Stations",
+    "href": "/stations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Zones",
+    "href": "/#zones",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Rates",
+    "href": "/#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Tournaments",
+    "href": "/tournaments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Cafe",
+    "href": "/food",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text74": "Community",
+  "link20": {
+    "text": "Friday events",
+    "href": "/#events",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Past results",
+    "href": "/tournaments?when=past",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Student rate",
+    "href": "/#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Gallery",
+    "href": "/#gallery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text75": "Help",
+  "link24": {
+    "text": "House rules",
+    "href": "/policy#house",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Cancel a booking",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Refunds",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text76": "Contact",
+  "link30": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text77": "Cash",
+  "text78": "bKash",
+  "text79": "Nagad",
+  "text80": "13+ alone",
+  "text81": "Neon Adda",
+  "link31": {
+    "text": "Stations",
+    "href": "/stations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Zones",
+    "href": "/#zones",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Rates",
+    "href": "/#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Tournaments",
+    "href": "/tournaments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Cafe",
+    "href": "/food",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Rules",
+    "href": "/policy#house",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Book a station",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text82": "Food order",
+  "text83": "Already at the lounge? Tell us where you are sitting.",
+  "text84": "Name",
+  "text85": "Station or table",
+  "text86": "Total, pay at the counter",
+  "link39": {
+    "text": "Add to a booking",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text87": "Order food only",
+  "text88": "Squad of 5? Ask about the private room"
+}

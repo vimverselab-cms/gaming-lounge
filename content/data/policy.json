@@ -1,0 +1,291 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Neon Adda",
+  "link2": {
+    "text": "Stations",
+    "href": "/stations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Zones",
+    "href": "/#zones",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Rates",
+    "href": "/#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Tournaments",
+    "href": "/tournaments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Cafe",
+    "href": "/food",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Rules",
+    "href": "/policy#house",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link8": {
+    "text": "Book a station",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "House policies",
+  "text4": "Short, fair and the same for everyone.",
+  "text5": "Privacy",
+  "text6": "Terms",
+  "text7": "House rules",
+  "text8": "Booking and cancellation",
+  "text9": "Food and allergies",
+  "text10": "Refunds",
+  "text11": "Privacy",
+  "text12": "We ask for a name and phone number so that we can hold your seat. The site has no server that stores them. They go into a WhatsApp message that you choose to send.",
+  "text13": "Your draft, food order and, if you tick the box, your name and number stay in this browser only.",
+  "text14": "Terms",
+  "text15": "A booking, registration or food order is a request until the lounge replies. Prices are for the station, not for each player, and are paid at the counter.",
+  "text16": "Station states, event places and prizes on this site are sample data.",
+  "text17": "House rules",
+  "text18": "Under 13s need an adult with them. Under 18s leave by 21:00 unless a guardian stays.",
+  "text19": "No smoking, vaping, alcohol or gambling.",
+  "text20": "No cheats, scripts or cracked software on our machines.",
+  "text21": "Keep food off the desk. You pay for damage caused on purpose or by carelessness.",
+  "text22": "Trash talk is fine. Abuse is not, and we ask people to leave for it.",
+  "text23": "Booking and cancellation",
+  "text24": "We hold a confirmed seat for 15 minutes after the start time. After that it can go to someone else.",
+  "text25": "Cancel at least two hours before: no problem.",
+  "text26": "Late arrival: your session still ends at the booked time.",
+  "text27": "Two no-shows: we ask for payment in advance next time.",
+  "text28": "Food and allergies",
+  "text29": "Our kitchen handles wheat, egg, milk, soy, peanut and shellfish. We cannot promise that any dish is free of traces.",
+  "text30": "Energy drinks are not sold to under 16s.",
+  "text31": "Refunds",
+  "text32": "If a station fails and we cannot move you, you pay only for the time you played.",
+  "text33": "Tournament entry is refunded if we cancel the event, or if you withdraw at least 24 hours before it starts.",
+  "text34": "Is a station free right now?",
+  "link9": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "A gaming lounge above Road 12. Play by the hour, eat at your seat, stay for the final.",
+  "text36": "Play",
+  "link10": {
+    "text": "Stations",
+    "href": "/stations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Zones",
+    "href": "/#zones",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Rates",
+    "href": "/#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Tournaments",
+    "href": "/tournaments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Cafe",
+    "href": "/food",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text37": "Community",
+  "link15": {
+    "text": "Friday events",
+    "href": "/#events",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Past results",
+    "href": "/tournaments?when=past",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Student rate",
+    "href": "/#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Gallery",
+    "href": "/#gallery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text38": "Help",
+  "link19": {
+    "text": "House rules",
+    "href": "/policy#house",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Cancel a booking",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Refunds",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Contact",
+  "link25": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text40": "Cash",
+  "text41": "bKash",
+  "text42": "Nagad",
+  "text43": "13+ alone",
+  "text44": "Neon Adda",
+  "link26": {
+    "text": "Stations",
+    "href": "/stations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Zones",
+    "href": "/#zones",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Rates",
+    "href": "/#rates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Tournaments",
+    "href": "/tournaments",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Cafe",
+    "href": "/food",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Rules",
+    "href": "/policy#house",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Book a station",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text45": "Food order",
+  "text46": "Already at the lounge? Tell us where you are sitting.",
+  "text47": "Name",
+  "text48": "Station or table",
+  "text49": "Total, pay at the counter",
+  "link34": {
+    "text": "Add to a booking",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text50": "Order food only",
+  "text51": "Squad of 5? Ask about the private room"
+}

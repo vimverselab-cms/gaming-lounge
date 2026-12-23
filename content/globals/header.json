@@ -1,0 +1,67 @@
+{
+  "links": [
+    {
+      "text": "Book",
+      "href": "/book",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Food",
+      "href": "/food",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Policy",
+      "href": "/policy",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Station",
+      "href": "/station",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Stations",
+      "href": "/stations",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Tournament",
+      "href": "/tournament",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Tournaments",
+      "href": "/tournaments",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

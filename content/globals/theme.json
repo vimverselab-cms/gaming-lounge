@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#19B78B",
+    "primaryContrast": "#03130D",
+    "background": "#F2F4F8",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#E4E9F1",
+    "text": "#0C1119",
+    "muted": "#556072",
+    "border": "#D5DDE8"
+  },
+  "fonts": {
+    "heading": "'Chakra Petch', sans-serif",
+    "body": "'Inter', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Neon Adda — gaming lounge and esports cafe in Dhaka",
+  "description": "Gaming lounge in Dhanmondi, Dhaka. Book PCs, consoles, racing sims and VR by the hour, join Friday tournaments and order food to your seat.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/9072394/pexels-photo-9072394.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Neon Adda — gaming lounge and esports cafe in Dhaka",
+    "description": "Gaming lounge in Dhanmondi, Dhaka. Book PCs, consoles, racing sims and VR by the hour, join Friday tournaments and order food to your seat.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "EntertainmentBusiness",
+    "name": "Neon Adda",
+    "description": "Gaming lounge in Dhanmondi, Dhaka. Book PCs, consoles, racing sims and VR by the hour, join Friday tournaments and order food to your seat.",
+    "openingHours": "Mo-Su 12:00-02:00",
+    "priceRange": "৳120–৳900",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Level 3, Road 12, Dhanmondi",
+      "addressLocality": "Dhaka",
+      "addressCountry": "BD"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#07090F\">"
+  ]
+}
